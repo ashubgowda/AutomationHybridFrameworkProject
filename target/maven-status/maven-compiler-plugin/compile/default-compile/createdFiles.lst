@@ -1,0 +1,8 @@
+pages\ProductCatalogPage.class
+utils\ExcelUtils.class
+pages\LoginPage.class
+pages\CartPage.class
+pages\CheckoutPage.class
+utils\ScreenshotUtils.class
+utils\ExtentManager.class
+utils\WaitUtils.class
